@@ -15,7 +15,7 @@ Scrum adaptado para uma pessoa, com quadro Kanban no GitHub, seguindo o método 
 
 ## Como chamar cada IA
 
-Todas são abertas no terminal do VS Code, na pasta do projeto, uma de cada vez. As três leem o `AGENTS.md` da raiz.
+Todas são abertas no terminal do VS Code, na pasta do projeto, uma de cada vez. As três seguem o `AGENTS.md` da raiz.
 
 | IA | Comando | Entrada |
 | --- | --- | --- |
@@ -25,7 +25,9 @@ Todas são abertas no terminal do VS Code, na pasta do projeto, uma de cada vez.
 
 O Gemini CLI deixou de atender contas pessoais em 18/06/2026 e foi [substituído pelo Antigravity CLI](https://developers.googleblog.com/an-important-update-transitioning-gemini-cli-to-antigravity-cli/).
 
-O Claude Code lê o `AGENTS.md` sozinho a partir da versão 2.1.277, desde que não exista um `CLAUDE.md` nesta pasta nem acima dela.
+O Claude Code chega às regras pelo `CLAUDE.md`, que só importa o `AGENTS.md`. Mudança de regra se faz no `AGENTS.md`, nunca no `CLAUDE.md`.
+
+**Antes de começar no Codex,** abra `/status`, aba Configuration: a linha Permissions deve mostrar "Ask for approval". Na versão 0.180.0, instalada em 31/12/2026, ela veio como "Approve for me", em que [outra IA aprova no lugar do PO](https://learn.chatgpt.com/docs/sandboxing). Para trocar, use `/permissions`.
 
 **Pedido padrão para uma rodada:**
 
