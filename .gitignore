@@ -1,0 +1,13 @@
+# Ambiente Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Senhas e chaves
+.env
+.env.*
+
+# Dados baixados ficam fora do Git; o código refaz o caminho
+dados/
