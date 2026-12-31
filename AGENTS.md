@@ -35,6 +35,7 @@ Regras do ciclo:
 - Toda objeção traz evidência ou um teste que a resolva.
 - Se não houver nada importante a dizer, escreva isso. Não invente crítica.
 - É uma volta só. Outra, apenas se o PO pedir.
+- Issues de 1 ou 2 pontos dispensam a crítica, a não ser que o PO peça.
 - Método e concepção são discutidos em `docs/rodadas/`. Código e conclusões, nos comentários do PR, que começam com o nome da IA, como `**Codex:**`, porque todas usam a conta do PO.
 
 ## Os dois portões
