@@ -31,7 +31,7 @@ A lista completa está na [concepção](docs/concepcao.md#limites-declarados).
 
 ## Como é feito
 
-Uma pessoa decide e três IAs trabalham com papéis definidos: Claude conduz e cuida do método, Codex cuida dos dados e do código, e Gemini tenta derrubar as conclusões. Toda conversa e toda decisão ficam registradas.
+Uma pessoa decide e três IAs trabalham com papéis definidos: Claude responde pelo método, Codex pelos dados e pelo código, e Gemini pela revisão final das conclusões. Em cada parte, as outras duas criticam antes da decisão. Toda conversa e toda decisão ficam registradas.
 
 - [Contrato do time](AGENTS.md)
 - [Concepção](docs/concepcao.md)

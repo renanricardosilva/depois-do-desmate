@@ -4,7 +4,7 @@
 
 **Período:** segunda 04/01 a quarta 06/01/2027, 3 sessões (decisão do PO em 31/12/2026). Os pontos ficam fora da velocidade.
 
-**Compromisso (12 pts):** issues 1 a 4 · **Desafio (2 pts):** issue 5
+**Compromisso (12 pts, proposta):** issues 1 a 4 · **Desafio (2 pts, proposta):** issue 5
 
 | Dia | O que acontece |
 | --- | --- |
@@ -29,7 +29,8 @@ Deixar o repositório pronto para as três IAs trabalharem com as mesmas regras.
 Ouvir as três IAs e escolher entre descrever, medir o efeito ou as duas em ordem.
 
 - [ ] Abertura revista pelo PO
-- [ ] Seções de Claude, Codex e Gemini preenchidas, cada uma pela própria IA
+- [ ] Críticas do Codex e do Gemini escritas, cada uma pela própria IA
+- [ ] Resposta do Claude a cada ponto levantado
 - [ ] Decisão do PO escrita, com motivo e data
 - [ ] Integrado ao `main` via PR revisado
 

@@ -10,13 +10,32 @@ Renan é o Product Owner (PO). Só ele decide objetivo, prioridade, escopo, mét
 
 ## Papéis
 
-| Papel | Quem | Faz | Não faz |
-| --- | --- | --- | --- |
-| Condução e método | Claude | Conduz as sprints, escreve issues, desenha a análise estatística | Não revisa o próprio desenho |
-| Dados e código | Codex (ChatGPT) | Coleta, limpeza, banco, testes automáticos | Não muda o método sem decisão registrada |
-| Revisão cética | Gemini | Tenta derrubar cada conclusão: viés, erro de dado, explicação alternativa | Não corrige o que critica; aponta e devolve |
+Cada parte do trabalho tem uma IA responsável. As outras duas criticam.
 
-Quem faz não revisa. Se uma ferramenta estiver indisponível, o PO redistribui o papel.
+| Parte | Responsável | Criticam |
+| --- | --- | --- |
+| Método: pergunta, desenho do estudo, análise estatística | Claude | Codex e Gemini |
+| Dados e código: coleta, limpeza, banco, testes | Codex (ChatGPT) | Claude e Gemini |
+| Conclusões: revisão final, tentando derrubar cada resultado | Gemini | Claude e Codex |
+
+Claude também conduz as sprints e escreve as issues. Se uma ferramenta estiver indisponível, o PO redistribui o papel.
+
+## O ciclo de crítica
+
+Vale para as três partes, sempre nesta ordem:
+
+1. **Proposta.** A responsável apresenta o trabalho e diz onde tem menos certeza.
+2. **Crítica.** Cada uma das outras duas traz até três pontos, os mais importantes. Cada ponto é uma **dúvida** ("não entendi por que..."), uma **melhoria** ("e se fizesse...?") ou uma **objeção** ("isto está errado porque...").
+3. **Resposta.** A responsável responde a cada ponto: aceito, e o que mudou; ou não aceito, e por quê.
+4. **Decisão.** O PO resolve o que ficou em aberto e encerra.
+
+Regras do ciclo:
+
+- Quem critica não altera o trabalho da responsável. Aponta e devolve.
+- Toda objeção traz evidência ou um teste que a resolva.
+- Se não houver nada importante a dizer, escreva isso. Não invente crítica.
+- É uma volta só. Outra, apenas se o PO pedir.
+- Método e concepção são discutidos em `docs/rodadas/`. Código e conclusões, nos comentários do PR, que começam com o nome da IA, como `**Codex:**`, porque todas usam a conta do PO.
 
 ## Os dois portões
 
@@ -44,10 +63,10 @@ Quem faz não revisa. Se uma ferramenta estiver indisponível, o PO redistribui 
 
 ## Como participar de uma rodada
 
-As conversas de concepção ficam em `docs/rodadas/`, um arquivo por pergunta.
+As conversas de concepção ficam em `docs/rodadas/`, um arquivo por pergunta, e seguem o ciclo de crítica.
 
 1. Leia o arquivo inteiro, inclusive as outras respostas.
 2. Escreva só na sua seção. Não edite a dos outros nem a do PO.
-3. Comece pela sua posição em uma frase. Depois: evidência, o que discorda das outras e o que faria você mudar de ideia.
+3. Diga primeiro a sua posição, em uma frase. Depois, os seus pontos e o que faria você mudar de ideia.
 4. Use no máximo 400 palavras.
 5. Discorde quando houver motivo. Três IAs concordando não é evidência: elas podem repetir o mesmo erro.

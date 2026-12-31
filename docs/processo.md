@@ -48,7 +48,7 @@ Para um bloqueio técnico, as IAs usariam uma segunda conta do GitHub, sem poder
 1. A issue nasce com critérios de aceite em caixinhas.
 2. O PO põe a etiqueta `aprovado`.
 3. A IA responsável cria a branch, trabalha e abre o PR com `Closes #N`.
-4. Outra IA revisa e comenta no PR.
+4. As outras duas IAs criticam, e a responsável responde a cada ponto, conforme o [ciclo de crítica](../AGENTS.md#o-ciclo-de-crítica).
 5. O PO lê, decide e autoriza o merge (*squash and merge*).
 
 ## Histórico de velocidade

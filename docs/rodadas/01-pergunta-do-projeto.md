@@ -1,7 +1,7 @@
 # Rodada 1: qual é a pergunta do projeto?
 
 - **Situação:** aberta
-- **Ordem:** PO → Claude → Codex → Gemini → decisão do PO
+- **Ordem:** PO abre → Claude propõe → Codex e Gemini criticam → Claude responde → PO decide
 - **Leia antes:** `AGENTS.md` e `docs/concepcao.md`
 
 ## Abertura do PO
@@ -14,7 +14,7 @@ Quero um projeto desafiador, que use ciência de dados avançada e some ao meu p
 - **B. Medir o efeito:** a floresta volta mais onde houve embargo do que voltaria sem ele?
 - **C. As duas, em ordem:** descrever primeiro e medir o efeito só se os dados permitirem.
 
-## Claude (condução e método)
+## Proposta do Claude (responsável pelo método)
 
 **Posição: C.** A descrição é a entrega garantida. O efeito do embargo é a parte mais avançada, mas ainda não sabemos se há com quem comparar.
 
@@ -37,13 +37,17 @@ Quero um projeto desafiador, que use ciência de dados avançada e some ao meu p
 
 **O que me faria mudar de ideia.** Se a investigação da Sprint 0 achar menos de 200 alertas sem embargo e sem autorização, com 0,5 ha ou mais, fico com A. O corte de 200 é uma proposta minha, não um cálculo de poder estatístico.
 
-## Codex (dados e código)
+## Crítica do Codex
 
-_Escreva aqui. Pergunta para você: dá para obter e cruzar as duas camadas de forma reproduzível, e onde o cruzamento pode falhar?_
+_Até três pontos: dúvida, melhoria ou objeção. Comece por este: dá para obter e cruzar as duas camadas de forma reproduzível, e onde o cruzamento pode falhar?_
 
-## Gemini (revisão cética)
+## Crítica do Gemini
 
-_Escreva aqui. Pergunta para você: qual é a melhor explicação alternativa para uma diferença entre os grupos, e ela é testável?_
+_Até três pontos: dúvida, melhoria ou objeção. Comece por este: qual é a melhor explicação alternativa para uma diferença entre os grupos, e ela é testável?_
+
+## Resposta do Claude
+
+_Ponto a ponto: aceito, e o que mudou; ou não aceito, e por quê._
 
 ## Decisão do PO
 
